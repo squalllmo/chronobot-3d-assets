@@ -1,0 +1,14 @@
+{
+  "assetVersion": "1.0.0",
+  "characters": [
+    { "id": "char_chronobot", "name": "標準小時光", "file": "models/base/chrono_bot_base.glb", "rarity": "common", "price": 0, "defaultOwned": true },
+    { "id": "char_neko_mech", "name": "星際貓咪機", "file": "models/base/char_neko_mech.glb", "thumb": "thumbnails/char_neko_mech.webp", "rarity": "epic", "price": 600 }
+  ],
+  "hats": [
+    { "id": "hat_cat_ears", "name": "粉嫩貓耳耳機", "file": "models/hats/hat_cat_ears.glb", "socket": "Socket_Hat", "hideAntenna": false, "price": 0, "defaultOwned": true },
+    { "id": "hat_wizard", "name": "星辰魔法師尖帽", "file": "models/hats/hat_wizard.glb", "thumb": "thumbnails/hat_wizard.webp", "socket": "Socket_Hat", "hideAntenna": true, "rarity": "epic", "price": 380 }
+  ],
+  "backs": [
+    { "id": "back_jetpack", "name": "經典雙噴射背包", "file": "models/backs/back_jetpack.glb", "socket": "Socket_Back", "price": 0, "defaultOwned": true }
+  ]
+}
