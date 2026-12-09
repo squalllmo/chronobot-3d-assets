@@ -1,10 +1,93 @@
 {
-  "manifestVersion": "1.0.0",
-  "updatedAt": "2026-12-04",
-  "baseCharacter": {
-    "id": "chrono_bot_base",
-    "name": "小時光 基礎版",
-    "url": "models/base/chrono_bot_base.glb"
+  "version": "1.2.0",
+  "baseCharacter": "characters/chrono_bot_base.glb",
+  "lobby": {
+    "plaza": {
+      "id": "lobby_plaza",
+      "name": "中央時空冒險廣場",
+      "file": "lobby/lobby_plaza.glb",
+      "draco": true
+    },
+    "stations": [
+      { "mode": "explore", "name": "時光圖鑑天文台", "file": "lobby/island_explore.glb" },
+      { "mode": "mission", "name": "修復任務公會台", "file": "lobby/island_mission.glb" },
+      { "mode": "verbforge", "name": "動詞鍛造工坊", "file": "lobby/island_verbforge.glb" },
+      { "mode": "ailab", "name": "AI 奧術魔法塔", "file": "lobby/island_ailab.glb" },
+      { "mode": "gamehub", "name": "任務成就寶箱台", "file": "lobby/island_gamehub.glb" },
+      { "mode": "teacher", "name": "教師指揮艦橋", "file": "lobby/island_teacher.glb", "teacherOnly": true }
+    ]
   },
-  "accessories": []
+  "characters": [
+    {
+      "id": "char_chrono_bot_base",
+      "name": "基礎小時光",
+      "rarity": "N",
+      "file": "characters/chrono_bot_base.glb",
+      "draco": true
+    },
+    {
+      "id": "char_astro_bot",
+      "name": "星際領航員",
+      "rarity": "SR",
+      "file": "characters/char_astro_bot.glb",
+      "thumbnail": "thumbnails/char_astro_bot.webp",
+      "draco": true
+    }
+  ],
+  "accessories": [
+    {
+      "id": "hat_cat_ears",
+      "name": "機械貓耳",
+      "rarity": "N",
+      "slot": "Socket_Hat",
+      "file": "accessories/hat_cat_ears.glb",
+      "thumbnail": "thumbnails/hat_cat_ears.webp",
+      "draco": true
+    },
+    {
+      "id": "hat_cap_chrono",
+      "name": "星海領航帽",
+      "rarity": "N",
+      "slot": "Socket_Hat",
+      "file": "accessories/hat_cap_chrono.glb",
+      "thumbnail": "thumbnails/hat_cap_chrono.webp",
+      "draco": true
+    },
+    {
+      "id": "hat_forge_helmet",
+      "name": "工匠護目安全帽",
+      "rarity": "R",
+      "slot": "Socket_Hat",
+      "file": "accessories/hat_forge_helmet.glb",
+      "thumbnail": "thumbnails/hat_forge_helmet.webp",
+      "draco": true
+    },
+    {
+      "id": "face_goggles",
+      "name": "冒險護目鏡",
+      "rarity": "R",
+      "slot": "Socket_FaceAcc",
+      "file": "accessories/face_goggles.glb",
+      "thumbnail": "thumbnails/face_goggles.webp",
+      "draco": true
+    },
+    {
+      "id": "ant_radar_mini",
+      "name": "微型星象天線",
+      "rarity": "N",
+      "slot": "Socket_Antenna",
+      "file": "accessories/ant_radar_mini.glb",
+      "thumbnail": "thumbnails/ant_radar_mini.webp",
+      "draco": true
+    },
+    {
+      "id": "back_jetpack",
+      "name": "噴射背包",
+      "rarity": "N",
+      "slot": "Socket_Back",
+      "file": "accessories/back_jetpack.glb",
+      "thumbnail": "thumbnails/back_jetpack.webp",
+      "draco": true
+    }
+  ]
 }
