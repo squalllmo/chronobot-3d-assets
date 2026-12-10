@@ -1,12 +1,32 @@
 {
-  "version": "1.2.0",
-  "baseCharacter": "characters/chrono_bot_base.glb",
+  "version": "1.2.3",
+  "baseCharacter": "models/base/chrono_bot_base.glb",
+  "monsters": {
+    "voidObsidianKnight": {
+      "id": "void_obsidian_knight",
+      "name": "虛空黑曜石晶體騎士",
+      "file": "characters/void_obsidian_knight.glb",
+      "draco": false
+    }
+  },
   "lobby": {
     "plaza": {
       "id": "lobby_plaza",
       "name": "中央時空冒險廣場",
       "file": "lobby/lobby_plaza.glb",
       "draco": true
+    },
+    "battleArena": {
+      "id": "floating_arena",
+      "name": "時空裂縫戰鬥擂台",
+      "file": "lobby/floating_arena.glb",
+      "draco": true
+    },
+    "verbForge": {
+      "id": "floating_forge_island",
+      "name": "懸浮蒸汽龐克鍛造島",
+      "file": "lobby/floating_forge_island.glb",
+      "draco": false
     },
     "stations": [
       { "mode": "explore", "name": "時光圖鑑天文台", "file": "lobby/island_explore.glb" },
@@ -22,7 +42,7 @@
       "id": "char_chrono_bot_base",
       "name": "基礎小時光",
       "rarity": "N",
-      "file": "characters/chrono_bot_base.glb",
+      "file": "models/base/chrono_bot_base.glb",
       "draco": true
     },
     {
@@ -39,8 +59,9 @@
       "id": "hat_cat_ears",
       "name": "機械貓耳",
       "rarity": "N",
+      "setId": "set_explorer",
       "slot": "Socket_Hat",
-      "file": "accessories/hat_cat_ears.glb",
+      "file": "accessories/set_explorer/hat_cat_ears.glb",
       "thumbnail": "thumbnails/hat_cat_ears.webp",
       "draco": true
     },
@@ -48,8 +69,9 @@
       "id": "hat_cap_chrono",
       "name": "星海領航帽",
       "rarity": "N",
+      "setId": "set_explorer",
       "slot": "Socket_Hat",
-      "file": "accessories/hat_cap_chrono.glb",
+      "file": "accessories/set_explorer/hat_cap_chrono.glb",
       "thumbnail": "thumbnails/hat_cap_chrono.webp",
       "draco": true
     },
@@ -57,8 +79,9 @@
       "id": "hat_forge_helmet",
       "name": "工匠護目安全帽",
       "rarity": "R",
+      "setId": "set_forge",
       "slot": "Socket_Hat",
-      "file": "accessories/hat_forge_helmet.glb",
+      "file": "accessories/set_forge/hat_forge_helmet.glb",
       "thumbnail": "thumbnails/hat_forge_helmet.webp",
       "draco": true
     },
@@ -66,8 +89,9 @@
       "id": "face_goggles",
       "name": "冒險護目鏡",
       "rarity": "R",
+      "setId": "set_explorer",
       "slot": "Socket_FaceAcc",
-      "file": "accessories/face_goggles.glb",
+      "file": "accessories/set_explorer/face_goggles.glb",
       "thumbnail": "thumbnails/face_goggles.webp",
       "draco": true
     },
@@ -75,8 +99,9 @@
       "id": "ant_radar_mini",
       "name": "微型星象天線",
       "rarity": "N",
+      "setId": "set_explorer",
       "slot": "Socket_Antenna",
-      "file": "accessories/ant_radar_mini.glb",
+      "file": "accessories/set_explorer/ant_radar_mini.glb",
       "thumbnail": "thumbnails/ant_radar_mini.webp",
       "draco": true
     },
@@ -84,8 +109,9 @@
       "id": "back_jetpack",
       "name": "噴射背包",
       "rarity": "N",
+      "setId": "set_explorer",
       "slot": "Socket_Back",
-      "file": "accessories/back_jetpack.glb",
+      "file": "accessories/set_explorer/back_jetpack.glb",
       "thumbnail": "thumbnails/back_jetpack.webp",
       "draco": true
     }
