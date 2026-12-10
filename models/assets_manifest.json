@@ -1,5 +1,5 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "baseCharacter": "models/base/chrono_bot_base.glb",
   "monsters": {
     "voidObsidianKnight": {
@@ -51,6 +51,14 @@
       "rarity": "SR",
       "file": "characters/char_astro_bot.glb",
       "thumbnail": "thumbnails/char_astro_bot.webp",
+      "draco": true
+    },
+    {
+      "id": "char_neko_mech",
+      "name": "疾風工匠機甲",
+      "rarity": "R",
+      "file": "characters/char_neko_mech.glb",
+      "thumbnail": "thumbnails/char_neko_mech.webp",
       "draco": true
     }
   ],
