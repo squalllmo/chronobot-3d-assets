@@ -1,5 +1,5 @@
 {
-  "version": "1.3.1",
+  "version": "1.4.0",
   "baseCharacter": "models/base/chrono_bot_base.glb",
   "monsters": {
     "voidObsidianKnight": {
@@ -145,6 +145,86 @@
       "slot": "Socket_Back",
       "file": "accessories/set_explorer/back_jetpack.glb",
       "thumbnail": "thumbnails/back_jetpack.webp",
+      "draco": true
+    },
+    {
+      "id": "chest_gear_core",
+      "name": "齒輪反應爐胸章",
+      "rarity": "R",
+      "setId": "set_forge",
+      "slot": "Socket_Chest",
+      "file": "accessories/set_forge/chest_gear_core.glb",
+      "thumbnail": "thumbnails/chest_gear_core.webp",
+      "draco": true
+    },
+    {
+      "id": "back_clock_key",
+      "name": "旋轉發條鑰匙",
+      "rarity": "R",
+      "setId": "set_forge",
+      "slot": "Socket_Back",
+      "file": "accessories/set_forge/back_clock_key.glb",
+      "thumbnail": "thumbnails/back_clock_key.webp",
+      "draco": true
+    },
+    {
+      "id": "hat_wizard",
+      "name": "奧術魔法尖帽",
+      "rarity": "R",
+      "setId": "set_arcane",
+      "slot": "Socket_Hat",
+      "file": "accessories/set_arcane/hat_wizard.glb",
+      "thumbnail": "thumbnails/hat_wizard.webp",
+      "draco": true
+    },
+    {
+      "id": "face_visor_cyber",
+      "name": "全息奧術單片鏡",
+      "rarity": "SR",
+      "setId": "set_arcane",
+      "slot": "Socket_FaceAcc",
+      "file": "accessories/set_arcane/face_visor_cyber.glb",
+      "thumbnail": "thumbnails/face_visor_cyber.webp",
+      "draco": true
+    },
+    {
+      "id": "hat_crown",
+      "name": "榮耀黃金皇冠",
+      "rarity": "SR",
+      "setId": "set_celestial",
+      "slot": "Socket_Hat",
+      "file": "accessories/set_celestial/hat_crown.glb",
+      "thumbnail": "thumbnails/hat_crown.webp",
+      "draco": true
+    },
+    {
+      "id": "back_gold_wings",
+      "name": "時空光翼",
+      "rarity": "SR",
+      "setId": "set_celestial",
+      "slot": "Socket_Back",
+      "file": "accessories/set_celestial/back_gold_wings.glb",
+      "thumbnail": "thumbnails/back_gold_wings.webp",
+      "draco": true
+    },
+    {
+      "id": "halo_angel_ring",
+      "name": "極光聖環",
+      "rarity": "EX",
+      "setId": "set_celestial",
+      "slot": "Socket_Halo",
+      "file": "accessories/set_celestial/halo_angel_ring.glb",
+      "thumbnail": "thumbnails/halo_angel_ring.webp",
+      "draco": true
+    },
+    {
+      "id": "chest_grand_crest",
+      "name": "宗師徽記胸章",
+      "rarity": "EX",
+      "setId": "set_grandmaster",
+      "slot": "Socket_Chest",
+      "file": "accessories/set_grandmaster/chest_grand_crest.glb",
+      "thumbnail": "thumbnails/chest_grand_crest.webp",
       "draco": true
     }
   ]
