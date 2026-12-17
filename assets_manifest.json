@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "baseCharacter": "models/base/chrono_bot_base.glb",
   "monsters": {
     "voidObsidianKnight": {
