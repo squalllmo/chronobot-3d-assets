@@ -1,5 +1,5 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "baseCharacter": "models/base/chrono_bot_base.glb",
   "monsters": {
     "voidObsidianKnight": {
@@ -27,6 +27,12 @@
       "name": "懸浮蒸汽龐克鍛造島",
       "file": "lobby/floating_forge_island.glb",
       "draco": false
+    },
+    "cardDuelArena": {
+      "id": "card_duel_arena",
+      "name": "時空卡牌對決舞台",
+      "file": "lobby/card_duel_arena.glb",
+      "draco": true
     },
     "stations": [
       { "mode": "explore", "name": "時光圖鑑天文台", "file": "lobby/island_explore.glb" },
