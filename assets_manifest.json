@@ -1,5 +1,5 @@
 {
-  "version": "1.4.6",
+  "version": "1.4.7",
   "baseCharacter": "models/base/chrono_bot_base.glb?v=20261225v2",
   "monsters": {
     "voidObsidianKnight": {
@@ -39,7 +39,8 @@
       { "mode": "mission", "name": "修復任務公會台", "file": "lobby/island_mission.glb" },
       { "mode": "verbforge", "name": "動詞鍛造工坊", "file": "lobby/island_verbforge.glb" },
       { "mode": "ailab", "name": "AI 奧術魔法塔", "file": "lobby/island_ailab.glb" },
-      { "mode": "gamehub", "name": "星輝冒險樂園", "file": "lobby/island_gamehub.glb" },
+      { "mode": "arcade", "name": "極速遊樂場", "file": "lobby/island_arcade.glb", "draco": true },
+      { "mode": "gamehub", "name": "星輝補給站", "file": "lobby/island_gamehub.glb" },
       { "mode": "teacher", "name": "教師指揮艦橋", "file": "lobby/island_teacher.glb", "teacherOnly": true }
     ]
   },
