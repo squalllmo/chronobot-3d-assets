@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "baseCharacter": "models/base/chrono_bot_base.glb?v=20261225v2",
   "monsters": {
     "voidObsidianKnight": {
@@ -59,6 +59,23 @@
           "arcade": "lobby/themes/cyber_neon/island_arcade.glb",
           "gamehub": "lobby/themes/cyber_neon/island_gamehub.glb",
           "teacher": "lobby/themes/cyber_neon/island_teacher.glb"
+        }
+      },
+      "molten_obsidian": {
+        "id": "theme_molten_obsidian",
+        "name": "炎獄黑曜神域",
+        "folder": "models/lobby/themes/molten_obsidian",
+        "tier": "B",
+        "draco": true,
+        "plaza": "lobby/themes/molten_obsidian/lobby_plaza.glb",
+        "stations": {
+          "explore": "lobby/themes/molten_obsidian/island_explore.glb",
+          "mission": "lobby/themes/molten_obsidian/island_mission.glb",
+          "verbforge": "lobby/themes/molten_obsidian/island_verbforge.glb",
+          "ailab": "lobby/themes/molten_obsidian/island_ailab.glb",
+          "arcade": "lobby/themes/molten_obsidian/island_arcade.glb",
+          "gamehub": "lobby/themes/molten_obsidian/island_gamehub.glb",
+          "teacher": "lobby/themes/molten_obsidian/island_teacher.glb"
         }
       }
     }
