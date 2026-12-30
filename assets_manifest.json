@@ -1,5 +1,5 @@
 {
-  "version": "1.5.3",
+  "version": "1.5.4",
   "baseCharacter": "models/base/chrono_bot_base.glb?v=20261225v2",
   "monsters": {
     "voidObsidianKnight": {
@@ -65,7 +65,7 @@
         "id": "theme_molten_obsidian",
         "name": "炎獄黑曜神域",
         "folder": "models/lobby/themes/molten_obsidian",
-        "tier": "B",
+        "tier": "C",
         "draco": true,
         "plaza": "lobby/themes/molten_obsidian/lobby_plaza.glb",
         "stations": {
