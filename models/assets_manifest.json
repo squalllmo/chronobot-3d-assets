@@ -1,5 +1,5 @@
 {
-  "version": "1.5.5",
+  "version": "1.5.6",
   "baseCharacter": "models/base/chrono_bot_base.glb?v=20261225v2",
   "monsters": {
     "voidObsidianKnight": {
@@ -277,6 +277,16 @@
       "slot": "Socket_Back",
       "file": "accessories/set_forge/back_clock_key.glb",
       "thumbnail": "thumbnails/back_clock_key.webp",
+      "draco": true
+    },
+    {
+      "id": "face_forge_visor",
+      "name": "熔岩鍛造面甲",
+      "rarity": "R",
+      "setId": "set_forge",
+      "slot": "Socket_FaceAcc",
+      "file": "accessories/set_forge/face_forge_visor.glb",
+      "thumbnail": "thumbnails/face_forge_visor.webp",
       "draco": true
     },
     {
