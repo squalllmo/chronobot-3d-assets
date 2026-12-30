@@ -1,5 +1,5 @@
 {
-  "version": "1.5.2",
+  "version": "1.5.3",
   "baseCharacter": "models/base/chrono_bot_base.glb?v=20261225v2",
   "monsters": {
     "voidObsidianKnight": {
@@ -93,6 +93,23 @@
           "arcade": "lobby/themes/classic_celestial/island_arcade.glb",
           "gamehub": "lobby/themes/classic_celestial/island_gamehub.glb",
           "teacher": "lobby/themes/classic_celestial/island_teacher.glb"
+        }
+      },
+      "sakura_spring": {
+        "id": "theme_sakura_spring",
+        "name": "櫻花春祭浮島",
+        "folder": "models/lobby/themes/sakura_spring",
+        "tier": "B",
+        "draco": true,
+        "plaza": "lobby/themes/sakura_spring/lobby_plaza.glb",
+        "stations": {
+          "explore": "lobby/themes/sakura_spring/island_explore.glb",
+          "mission": "lobby/themes/sakura_spring/island_mission.glb",
+          "verbforge": "lobby/themes/sakura_spring/island_verbforge.glb",
+          "ailab": "lobby/themes/sakura_spring/island_ailab.glb",
+          "arcade": "lobby/themes/sakura_spring/island_arcade.glb",
+          "gamehub": "lobby/themes/sakura_spring/island_gamehub.glb",
+          "teacher": "lobby/themes/sakura_spring/island_teacher.glb"
         }
       }
     }
