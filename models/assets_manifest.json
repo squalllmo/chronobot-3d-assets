@@ -1,5 +1,5 @@
 {
-  "version": "1.5.6",
+  "version": "1.5.7",
   "baseCharacter": "models/base/chrono_bot_base.glb?v=20261225v2",
   "monsters": {
     "voidObsidianKnight": {
@@ -310,6 +310,36 @@
       "draco": true
     },
     {
+      "id": "back_arcane_staff",
+      "name": "奧術星輝法杖",
+      "rarity": "R",
+      "setId": "set_arcane",
+      "slot": "Socket_Back",
+      "file": "accessories/set_arcane/back_arcane_staff.glb",
+      "thumbnail": "thumbnails/back_arcane_staff.webp",
+      "draco": true
+    },
+    {
+      "id": "chest_arcane_sigil",
+      "name": "星塔符文核心",
+      "rarity": "SR",
+      "setId": "set_arcane",
+      "slot": "Socket_Chest",
+      "file": "accessories/set_arcane/chest_arcane_sigil.glb",
+      "thumbnail": "thumbnails/chest_arcane_sigil.webp",
+      "draco": true
+    },
+    {
+      "id": "chest_celestial_aegis",
+      "name": "聖殿星辰聖盾章",
+      "rarity": "SR",
+      "setId": "set_celestial",
+      "slot": "Socket_Chest",
+      "file": "accessories/set_celestial/chest_celestial_aegis.glb",
+      "thumbnail": "thumbnails/chest_celestial_aegis.webp",
+      "draco": true
+    },
+    {
       "id": "hat_crown",
       "name": "榮耀黃金皇冠",
       "rarity": "SR",
@@ -347,6 +377,36 @@
       "slot": "Socket_Chest",
       "file": "accessories/set_grandmaster/chest_grand_crest.glb",
       "thumbnail": "thumbnails/chest_grand_crest.webp",
+      "draco": true
+    },
+    {
+      "id": "hat_grand_diadem",
+      "name": "宗師日輪聖冕",
+      "rarity": "EX",
+      "setId": "set_grandmaster",
+      "slot": "Socket_Hat",
+      "file": "accessories/set_grandmaster/hat_grand_diadem.glb",
+      "thumbnail": "thumbnails/hat_grand_diadem.webp",
+      "draco": true
+    },
+    {
+      "id": "back_grand_mantle",
+      "name": "帝皇金羽披翼",
+      "rarity": "EX",
+      "setId": "set_grandmaster",
+      "slot": "Socket_Back",
+      "file": "accessories/set_grandmaster/back_grand_mantle.glb",
+      "thumbnail": "thumbnails/back_grand_mantle.webp",
+      "draco": true
+    },
+    {
+      "id": "halo_grand_orrery",
+      "name": "終極時空羅盤環",
+      "rarity": "EX",
+      "setId": "set_grandmaster",
+      "slot": "Socket_Halo",
+      "file": "accessories/set_grandmaster/halo_grand_orrery.glb",
+      "thumbnail": "thumbnails/halo_grand_orrery.webp",
       "draco": true
     }
   ]
