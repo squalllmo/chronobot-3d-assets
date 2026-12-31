@@ -1,5 +1,5 @@
 {
-  "version": "1.5.7",
+  "version": "1.6.0",
   "baseCharacter": "models/base/chrono_bot_base.glb?v=20261225v2",
   "monsters": {
     "voidObsidianKnight": {
@@ -9,6 +9,32 @@
       "draco": false
     }
   },
+  "bosses": [
+    {
+      "id": "boss_chrono_dragon",
+      "name": "時空裂隙巨龍",
+      "file": "characters/boss_chrono_dragon.glb",
+      "thumbnail": "thumbnails/boss_chrono_dragon.webp",
+      "themeColor": "#C084FC",
+      "draco": true
+    },
+    {
+      "id": "boss_verb_golem",
+      "name": "熔岩鍛造巨像",
+      "file": "characters/boss_verb_golem.glb",
+      "thumbnail": "thumbnails/boss_verb_golem.webp",
+      "themeColor": "#FF8A1F",
+      "draco": true
+    },
+    {
+      "id": "boss_mist_phantom",
+      "name": "迷霧時光幻靈",
+      "file": "characters/boss_mist_phantom.glb",
+      "thumbnail": "thumbnails/boss_mist_phantom.webp",
+      "themeColor": "#2EE6FF",
+      "draco": true
+    }
+  ],
   "lobby": {
     "plaza": {
       "id": "lobby_plaza",
@@ -32,6 +58,12 @@
       "id": "card_duel_arena",
       "name": "時空卡牌對決舞台",
       "file": "lobby/card_duel_arena.glb",
+      "draco": true
+    },
+    "raidArena": {
+      "id": "raid_arena",
+      "name": "課室 16:9 共戰聖殿",
+      "file": "lobby/raid_arena.glb",
       "draco": true
     },
     "stations": [
